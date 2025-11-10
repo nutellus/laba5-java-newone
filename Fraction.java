@@ -1,7 +1,7 @@
 public class Fraction implements Fractionable {
     private int numerator;
     private int denominator;
-    private Double cachedValue; // кэш для вещественного значения
+    private Double cachedValue; 
 
     public Fraction(int numerator, int denominator) {
         setNumerator(numerator);
@@ -43,3 +43,4 @@ public class Fraction implements Fractionable {
         return numerator == other.numerator && denominator == other.denominator;
     }
 }
+
